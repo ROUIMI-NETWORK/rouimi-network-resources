@@ -12,6 +12,7 @@ Network · Cybersecurity · Cloud, بالدارجة مع المصطلحات ال
 | Fiber Optics & SFP Guide | [Download](guides/FIBER-SFP-GUIDE.pdf) |
 | 15 Projets PFE | [Download](guides/PFE-15-Projects.pdf) |
 | Incident Response Playbook | [Download](guides/ROUIMI-NETWORK-IR-PLAYBOOK.pdf) |
+| 🔥 Checklist Audit Firewall FortiGate: 139 controls, 13 domains, CLI incluse | [PDF](guides/firewall-audit/ROUIMI-NETWORK-Checklist-Audit-Firewall.pdf) · [Excel](guides/firewall-audit/ROUIMI-NETWORK-Checklist-Audit-Firewall.xlsx) |
 
 ## 🗺️ Roadmaps
 
