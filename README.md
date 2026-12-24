@@ -8,6 +8,7 @@ Network · Cybersecurity · Cloud, بالدارجة مع المصطلحات ال
 
 | Guide | PDF |
 |---|---|
+| 🆕 Roadmap gratuite 2027: من الصفر حتى الـJob الأول (Network & SOC، 6 شهور، Lab بـ0 DH) | [Download](guides/ROUIMI-NETWORK-Roadmap-Zero-Premier-Job-2027.pdf) |
 | Network Engineer Roadmap | [Download](guides/ROUIMI-Network-Engineer-Roadmap.pdf) |
 | Fiber Optics & SFP Guide | [Download](guides/FIBER-SFP-GUIDE.pdf) |
 | 15 Projets PFE | [Download](guides/PFE-15-Projects.pdf) |
